@@ -3,8 +3,8 @@ from dataclasses import asdict
 import pandas as pd
 import streamlit as st
 
-from core import state
-from core.rules import Rules
+import state
+from rules import Rules
 
 st.title("Risk rules")
 st.write("Each rule adds points when it matches. The points add up to a risk score, limited to 100.")

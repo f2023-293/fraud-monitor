@@ -1,7 +1,7 @@
 import streamlit as st
 
-from core import db, state
-from core.rules import queue
+import db, state
+from rules import queue
 
 st.title("Review queue")
 st.write("Flagged transactions, riskiest first. A person makes every decision.")

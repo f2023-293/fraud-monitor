@@ -1,6 +1,6 @@
 import streamlit as st
 
-from core import state
+import state
 
 st.title("Data and assumptions")
 s = st.session_state

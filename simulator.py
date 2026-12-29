@@ -3,8 +3,8 @@ from dataclasses import replace
 import plotly.graph_objects as go
 import streamlit as st
 
-from core import state
-from core.rules import best_cutoff, cutoff_table, outcome
+import state
+from rules import best_cutoff, cutoff_table, outcome
 
 st.title("What-if simulator")
 st.write("Test different limits and team sizes before changing the rules. Results describe past "

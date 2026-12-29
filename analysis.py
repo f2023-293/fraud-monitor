@@ -2,7 +2,7 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-from core import state
+import state
 
 st.title("Transaction analysis")
 df = state.filters(state.scored(), "an")

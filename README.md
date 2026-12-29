@@ -8,7 +8,7 @@ Business Analytics, BIA Section B. Group: Ali Sayam, Aliyaan Hussain and Taha Ta
 
 **Live app:** add your streamlit.app link here
 
-![Overview page](docs/images/overview.png)
+![Overview page](overview.png)
 
 ## What it does
 
@@ -56,22 +56,23 @@ The tests cover each rule at its limit, data cleaning, bad rule settings, empty 
 
 ## Documents
 
-- [Data source](docs/DATA_SOURCE.md)
-- [Business rules and assumptions](docs/BUSINESS_RULES.md)
-- [Demonstration script](docs/DEMO_SCRIPT.md)
+- [Data source](DATA_SOURCE.md)
+- [Business rules and assumptions](BUSINESS_RULES.md)
+- [Demonstration script](DEMO_SCRIPT.md)
 
 ## Structure
 
 ```
 app.py               start page with navigation and refresh
-views/               one file per page
-core/db.py           connection, tables, reads and writes
-core/synthetic.py    builds the synthetic data
-core/clean.py        validation
-core/rules.py        risk rules, scores, KPIs and cutoff choice
-core/state.py        filters and chart style shared by all pages
-scripts/             optional command line loader
-tests/               automated tests
+overview.py, analysis.py, review_queue.py, simulator.py, rule_settings.py, data_quality.py
+                     one file per page
+db.py                connection, tables, reads and writes
+synthetic.py         builds the synthetic data
+clean.py             validation
+rules.py             risk rules, scores, KPIs and cutoff choice
+state.py             filters and chart style shared by all pages
+seed_database.py     optional command line loader
+test_app.py          automated tests
 ```
 
 ## Security

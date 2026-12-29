@@ -106,7 +106,7 @@ def tables_ready(engine):
 
 def load_synthetic_data(engine):
     """Create the tables and fill them. Refuses to touch a database that has rows."""
-    from core.synthetic import build
+    from synthetic import build
     metadata.create_all(engine)
     frames = build()
     pairs = [(customers, frames["customers"]), (transactions, frames["transactions"]),

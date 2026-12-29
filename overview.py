@@ -1,8 +1,8 @@
 import plotly.graph_objects as go
 import streamlit as st
 
-from core import state
-from core.rules import LEVELS_NOTE, RULE_NAMES, kpis, queue
+import state
+from rules import LEVELS_NOTE, RULE_NAMES, kpis, queue
 
 st.title("Fraud monitoring overview")
 df = state.filters(state.scored(), "ov")
@@ -37,7 +37,7 @@ else:
     hits = waiting[list(RULE_NAMES)].sum()
     st.markdown(f"**3. Most common reason: {RULE_NAMES[hits.idxmax()].lower()}**, "
                 f"seen in {int(hits.max())} of {len(waiting)} waiting transactions.")
-    st.page_link("views/review_queue.py", label="Open the review queue", icon=":material/arrow_forward:")
+    st.page_link("review_queue.py", label="Open the review queue", icon=":material/arrow_forward:")
 
 left, right = st.columns([1.6, 1])
 with left:

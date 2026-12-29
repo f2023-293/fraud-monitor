@@ -5,9 +5,9 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-from core import db
-from core.clean import clean
-from core.rules import Rules, add_reviews, score
+import db
+from clean import clean
+from rules import Rules, add_reviews, score
 
 PKT = timezone(timedelta(hours=5))
 BLUE, INK, MUTED, GRID = "#257de0", "#191919", "#666666", "#e7e7e7"

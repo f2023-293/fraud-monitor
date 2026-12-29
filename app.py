@@ -1,7 +1,7 @@
 """Financial Fraud Monitoring System. Start with:  streamlit run app.py"""
 import streamlit as st
 
-from core import db, state
+import db, state
 
 st.set_page_config(page_title="Fraud Monitoring System", page_icon=":material/shield:", layout="wide")
 s = st.session_state
@@ -11,12 +11,12 @@ if "clean" not in s and not s.get("load_error"):
         state.refresh()
 
 page = st.navigation([
-    st.Page("views/overview.py", title="Overview", icon=":material/dashboard:", default=True),
-    st.Page("views/analysis.py", title="Transaction Analysis", icon=":material/query_stats:"),
-    st.Page("views/review_queue.py", title="Review Queue", icon=":material/fact_check:"),
-    st.Page("views/simulator.py", title="What-If Simulator", icon=":material/tune:"),
-    st.Page("views/rule_settings.py", title="Risk Rules", icon=":material/rule:"),
-    st.Page("views/data_quality.py", title="Data and Assumptions", icon=":material/database:"),
+    st.Page("overview.py", title="Overview", icon=":material/dashboard:", default=True),
+    st.Page("analysis.py", title="Transaction Analysis", icon=":material/query_stats:"),
+    st.Page("review_queue.py", title="Review Queue", icon=":material/fact_check:"),
+    st.Page("simulator.py", title="What-If Simulator", icon=":material/tune:"),
+    st.Page("rule_settings.py", title="Risk Rules", icon=":material/rule:"),
+    st.Page("data_quality.py", title="Data and Assumptions", icon=":material/database:"),
 ])
 
 with st.sidebar:
