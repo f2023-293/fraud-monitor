@@ -6,7 +6,7 @@ A Streamlit application that reads transactions from a SQL database, scores them
 
 Business Analytics, BIA Section B. Group: Ali Sayam, Aliyaan Hussain and Taha Tahir.
 
-**Live app:** add your streamlit.app link here
+**Live app:** https://bd5mpzfcn8rit5xagvhmrp.streamlit.app/
 
 ![Overview page](overview.png)
 
