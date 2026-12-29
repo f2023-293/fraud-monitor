@@ -4,7 +4,7 @@ A Streamlit application that reads transactions from a SQL database, scores them
 
 **All data is synthetic.** No real customer or transaction is used. The app never blocks a transaction. A person makes every decision.
 
-Business Analytics, BIA Section B. Group: Saleh Ahmad Sehgal, Ali Sayam, Aliyaan Hussain and Taha Tahir.
+Business Analytics, BIA Section B. Group: Ali Sayam, Aliyaan Hussain and Taha Tahir.
 
 **Live app:** add your streamlit.app link here
 
